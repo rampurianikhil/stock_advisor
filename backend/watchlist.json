@@ -1,0 +1,191 @@
+[
+  {
+    "symbol": "ONGC",
+    "entry": 296.1,
+    "sl": 294.26,
+    "target": 299.78,
+    "rr_ratio": 2.0,
+    "score": 99,
+    "zone_type": "RBR",
+    "demand_zone": {
+      "zone_high": 294.9,
+      "zone_low": 294.9,
+      "sl_level": 294.26,
+      "width_pct": 0.0,
+      "strength": 2.61,
+      "type": "RBR",
+      "bars_ago": 69,
+      "base_count": 1
+    },
+    "signals": [
+      "RBR demand zone (strength 2.61x)",
+      "Daily trend bullish",
+      "Watchlist \u2014 confirm at open at zone base",
+      "EMA 9 > 21 on 5min",
+      "Volume spike 1.6x",
+      "RSI 54",
+      "Tight base (1 candle)"
+    ]
+  },
+  {
+    "symbol": "TRENT",
+    "entry": 4177.07,
+    "sl": 4120.97,
+    "target": 4289.27,
+    "rr_ratio": 2.0,
+    "score": 98,
+    "zone_type": "RBR",
+    "demand_zone": {
+      "zone_high": 4138.5,
+      "zone_low": 4128.9,
+      "sl_level": 4120.97,
+      "width_pct": 0.23,
+      "strength": 3.8,
+      "type": "RBR",
+      "bars_ago": 7,
+      "base_count": 2
+    },
+    "signals": [
+      "RBR demand zone (strength 3.8x)",
+      "Daily trend bullish",
+      "Watchlist \u2014 confirm at open at zone base",
+      "EMA 9 > 21 on 5min",
+      "RSI 56",
+      "Tight base (2 candles)"
+    ]
+  },
+  {
+    "symbol": "SOBHA",
+    "entry": 1391.89,
+    "sl": 1364.63,
+    "target": 1446.41,
+    "rr_ratio": 2.0,
+    "score": 98,
+    "zone_type": "DBR",
+    "demand_zone": {
+      "zone_high": 1370.0,
+      "zone_low": 1368.0,
+      "sl_level": 1364.63,
+      "width_pct": 0.15,
+      "strength": 3.76,
+      "type": "DBR",
+      "bars_ago": 2,
+      "base_count": 1
+    },
+    "signals": [
+      "DBR demand zone (strength 3.76x)",
+      "Daily trend bullish",
+      "Watchlist \u2014 confirm at open at zone base",
+      "EMA 9 > 21 on 5min",
+      "Volume spike 1.5x",
+      "RSI 67",
+      "Tight base (1 candle)"
+    ]
+  },
+  {
+    "symbol": "UPL",
+    "entry": 637.84,
+    "sl": 630.72,
+    "target": 652.08,
+    "rr_ratio": 2.0,
+    "score": 93,
+    "zone_type": "RBR",
+    "demand_zone": {
+      "zone_high": 632.15,
+      "zone_low": 631.75,
+      "sl_level": 630.72,
+      "width_pct": 0.06,
+      "strength": 4.58,
+      "type": "RBR",
+      "bars_ago": 26,
+      "base_count": 1
+    },
+    "signals": [
+      "RBR demand zone (strength 4.58x)",
+      "Watchlist \u2014 confirm at open at zone base",
+      "EMA 9 > 21 on 5min",
+      "Volume spike 4.9x",
+      "Tight base (1 candle)"
+    ]
+  },
+  {
+    "symbol": "INDHOTEL",
+    "entry": 658.66,
+    "sl": 648.35,
+    "target": 679.28,
+    "rr_ratio": 2.0,
+    "score": 90,
+    "zone_type": "DBR",
+    "demand_zone": {
+      "zone_high": 650.0,
+      "zone_low": 649.55,
+      "sl_level": 648.35,
+      "width_pct": 0.07,
+      "strength": 5.7,
+      "type": "DBR",
+      "bars_ago": 71,
+      "base_count": 1
+    },
+    "signals": [
+      "DBR demand zone (strength 5.7x)",
+      "Daily trend bullish",
+      "Watchlist \u2014 confirm at open at zone base",
+      "Volume spike 3.1x",
+      "RSI 49",
+      "Tight base (1 candle)"
+    ]
+  },
+  {
+    "symbol": "JKCEMENT",
+    "entry": 5550.54,
+    "sl": 5450.04,
+    "target": 5751.54,
+    "rr_ratio": 2.0,
+    "score": 90,
+    "zone_type": "RBR",
+    "demand_zone": {
+      "zone_high": 5468.0,
+      "zone_low": 5461.5,
+      "sl_level": 5450.04,
+      "width_pct": 0.12,
+      "strength": 2.77,
+      "type": "RBR",
+      "bars_ago": 14,
+      "base_count": 1
+    },
+    "signals": [
+      "RBR demand zone (strength 2.77x)",
+      "15min higher highs + higher lows",
+      "Watchlist \u2014 confirm at open at zone base",
+      "EMA 9 > 21 on 5min",
+      "RSI 56",
+      "Tight base (1 candle)"
+    ]
+  },
+  {
+    "symbol": "TATAPOWER",
+    "entry": 410.96,
+    "sl": 408.94,
+    "target": 415.0,
+    "rr_ratio": 2.0,
+    "score": 90,
+    "zone_type": "RBR",
+    "demand_zone": {
+      "zone_high": 409.6,
+      "zone_low": 409.6,
+      "sl_level": 408.94,
+      "width_pct": 0.0,
+      "strength": 6.17,
+      "type": "RBR",
+      "bars_ago": 63,
+      "base_count": 1
+    },
+    "signals": [
+      "RBR demand zone (strength 6.17x)",
+      "Watchlist \u2014 confirm at open at zone base",
+      "Volume spike 1.7x",
+      "RSI 48",
+      "Tight base (1 candle)"
+    ]
+  }
+]

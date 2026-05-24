@@ -1,0 +1,63 @@
+# Nifty 200 — NSE symbols (large cap + mid cap)
+# Source: NSE India index constituents (updated periodically)
+# Format: plain NSE ticker symbols used with Zerodha Kite as "NSE:<SYMBOL>"
+
+NIFTY200_SYMBOLS = [
+    # ── Nifty 50 (Large Cap) ─────────────────────────────────────────────────
+    "RELIANCE", "TCS", "HDFCBANK", "BHARTIARTL", "ICICIBANK",
+    "INFOSYS", "SBIN", "HINDUNILVR", "ITC", "LT",
+    "KOTAKBANK", "AXISBANK", "BAJFINANCE", "MARUTI", "ASIANPAINT",
+    "TITAN", "SUNPHARMA", "NTPC", "POWERGRID", "ULTRACEMCO",
+    "WIPRO", "HCLTECH", "TATAMOTORS", "TATASTEEL", "ADANIENT",
+    "ADANIPORTS", "BAJAJFINSV", "TECHM", "NESTLEIND", "COALINDIA",
+    "GRASIM", "HINDALCO", "JSWSTEEL", "BPCL", "ONGC",
+    "DIVISLAB", "DRREDDY", "CIPLA", "APOLLOHOSP", "EICHERMOT",
+    "BRITANNIA", "HEROMOTOCO", "SHREECEM", "TATACONSUM", "INDUSINDBK",
+    "M&M", "BAJAJ-AUTO", "SBILIFE", "HDFCLIFE", "UPL",
+
+    # ── Nifty Next 50 (Large-Mid Cap) ────────────────────────────────────────
+    "ADANIGREEN", "ADANITRANS", "ATGL", "AWL", "BAJAJHLDNG",
+    "BANKBARODA", "BERGEPAINT", "BEL", "BOSCHLTD", "CANBK",
+    "CHOLAFIN", "COLPAL", "DLF", "FEDERALBNK", "GODREJCP",
+    "HAVELLS", "ICICIGI", "ICICIPRULI", "INDUSTOWER", "IRCTC",
+    "JINDALSTEL", "LODHA", "LTIM", "LUPIN", "MCDOWELL-N",
+    "MOTHERSON", "MUTHOOTFIN", "NAUKRI", "OFSS", "PAGEIND",
+    "PIDILITIND", "RECLTD", "SBICARD", "SIEMENS", "TRENT",
+    "TVSMOTOR", "UNITDSPR", "VEDL", "VOLTAS", "ZYDUSLIFE",
+    "ZOMATO", "IRFC", "HAL", "RVNL", "PFC",
+    "NHPC", "SJVN", "HUDCO", "CESC", "TORNTPOWER",
+
+    # ── Nifty Midcap 100 ─────────────────────────────────────────────────────
+    "ABCAPITAL", "ABFRL", "ALKEM", "AMBUJACEM", "AUROPHARMA",
+    "BANDHANBNK", "BIOCON", "BLUEDART", "BLUESTARCO", "BRIGADE",
+    "BSE", "CAMS", "CANFINHOME", "CASTROLIND", "CDSL",
+    "CELLO", "CGPOWER", "COFORGE", "CONCOR", "COROMANDEL",
+    "CRISIL", "CROMPTON", "CYIENT", "DALBHARAT", "DEEPAKNTR",
+    "DELHIVERY", "DIXON", "DMART", "EMAMILTD", "ESCORTS",
+    "EXIDEIND", "FINCABLES", "FORTIS", "GAIL", "GLAXO",
+    "GLENMARK", "GMRAIRPORT", "GODREJIND", "GODREJPROP", "GRANULES",
+    "GSPL", "HINDPETRO", "HONAUT", "IDFCFIRSTB", "INDHOTEL",
+    "INDIGO", "IOC", "IPCALAB", "JKCEMENT", "JUBLFOOD",
+    "KAJARIACER", "KANSAINER", "KEC", "KPITTECH", "LAURUSLABS",
+    "LICHSGFIN", "LINDEINDIA", "LALPATHLAB", "LTTS", "LUPIN",
+    "M&MFIN", "MARICO", "MAX", "MAXHEALTH", "MCX",
+    "METROPOLIS", "MFSL", "MRPL", "MPHASIS", "NATIONALUM",
+    "NAVINFLUOR", "NMDC", "NYKAA", "OBEROIRLTY", "PATANJALI",
+    "PAYTM", "PERSISTENT", "PETRONET", "PIIND", "POLICYBZR",
+    "POLYCAB", "PRESTIGE", "PVR", "RAMCOCEM", "RBLBANK",
+    "REDINGTON", "RELAXO", "SAIL", "SCHAEFFLER", "SKFINDIA",
+    "SOBHA", "SOLARINDS", "SRF", "STARHEALTH", "SUNTV",
+    "SUPREMEIND", "SWIGGY", "TATACOMM", "TATAELXSI", "TATAINVEST",
+    "TATAPOWER", "THERMAX", "TIMKEN", "TORNTPHARM", "TRIDENT",
+    "UFLEX", "UNIONBANK", "UTIAMC", "VEDL", "IDEA",
+    "WHIRLPOOL", "YESBANK", "ZEEL",
+]
+
+# Deduplicate while preserving order
+seen = set()
+_deduped = []
+for s in NIFTY200_SYMBOLS:
+    if s not in seen:
+        seen.add(s)
+        _deduped.append(s)
+NIFTY200_SYMBOLS = _deduped
